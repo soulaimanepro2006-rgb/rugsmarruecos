@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zrabi Maroc - Luxury Traditional Moroccan Carpets</title>
+    <meta name="description"
+        content="Discover premium, handmade Moroccan carpets. Berber, Beni Ouarain, Kilim, and more. Authentic luxury design.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <span data-i18n="top_bar_message">Free shipping in Morocco • Worldwide shipping available</span>
+            <div class="language-selector">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="fr">FR</button>
+                <button class="lang-btn" data-lang="ar">عربي</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <div class="logo">
+                <a href="#" onclick="navigate('home')">Zrabi Maroc</a>
+            </div>
+            <nav class="nav-links">
+                <a href="#" onclick="navigate('home')" data-i18n="nav_home">Home</a>
+                <a href="#" onclick="navigate('shop')" data-i18n="nav_shop">Shop</a>
+                <a href="#" onclick="navigate('faq')" data-i18n="nav_faq">FAQ</a>
+                <a href="#" onclick="navigate('contact')" data-i18n="nav_contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn" id="theme-toggle" aria-label="Toggle Dark Mode" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button onclick="navigate('shop')" class="icon-btn" aria-label="Search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="menu-toggle" aria-label="Menu" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- VIEWS CONTAINER -->
+    <main id="app-content">
+
+        <!-- HOME VIEW -->
+        <section id="home-view" class="view active">
+            <!-- Hero Slider -->
+            <div class="hero-slider">
+                <div class="slides">
+                    <div class="slide active" style="background-image: url('assets/images/hero_new_1.jpg');">
+                        <div class="slide-content">
+                            <h1 data-i18n="hero_1_title">Beni Ouarain Elegance</h1>
+                            <p data-i18n="hero_1_desc">Luxurious white wool with delicate geometric patterns.</p>
+                            <div class="hero-actions">
+                                <button class="btn btn-primary" onclick="navigate('shop')" data-i18n="shop_now">Shop
+                                    Now</button>
+                                <a href="https://wa.me/212773110228?text=Hello,%20I%20am%20interested%20in%20your%20Moroccan%20carpets"
+                                    target="_blank" class="btn btn-outline-white" data-i18n="contact_wa"><i
+                                        class="fab fa-whatsapp"></i> Contact via WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide" style="background-image: url('assets/images/hero_new_2.jpg');">
+                        <div class="slide-content">
+                            <h1 data-i18n="hero_2_title">Royal Moroccan Red</h1>
+                            <p data-i18n="hero_2_desc">Rich colors and intricate traditional craftsmanship.</p>
+                            <div class="hero-actions">
+                                <button class="btn btn-primary" onclick="navigate('shop')" data-i18n="shop_now">Shop
+                                    Now</button>
+                                <a href="https://wa.me/212773110228?text=Hello,%20I%20am%20interested%20in%20your%20Moroccan%20carpets"
+                                    target="_blank" class="btn btn-outline-white" data-i18n="contact_wa"><i
+                                        class="fab fa-whatsapp"></i> Contact via WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide" style="background-image: url('assets/images/hero_new_3.jpg');">
+                        <div class="slide-content">
+                            <h1 data-i18n="hero_3_title">Colorful Kilim flatweaves</h1>
+                            <p data-i18n="hero_3_desc">Vibrant Moroccan aesthetic for modern lifestyle.</p>
+                            <div class="hero-actions">
+                                <button class="btn btn-primary" onclick="navigate('shop')" data-i18n="shop_now">Shop
+                                    Now</button>
+                                <a href="https://wa.me/212773110228?text=Hello,%20I%20am%20interested%20in%20your%20Moroccan%20carpets"
+                                    target="_blank" class="btn btn-outline-white" data-i18n="contact_wa"><i
+                                        class="fab fa-whatsapp"></i> Contact via WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide" style="background-image: url('assets/images/hero_new_4.jpg');">
+                        <div class="slide-content">
+                            <h1 data-i18n="hero_4_title">Classic Berber Heritage</h1>
+                            <p data-i18n="hero_4_desc">Authentic handmade rugs combining warmth with timeless design.
+                            </p>
+                            <div class="hero-actions">
+                                <button class="btn btn-primary" onclick="navigate('shop')" data-i18n="shop_now">Shop
+                                    Now</button>
+                                <a href="https://wa.me/212773110228?text=Hello,%20I%20am%20interested%20in%20your%20Moroccan%20carpets"
+                                    target="_blank" class="btn btn-outline-white" data-i18n="contact_wa"><i
+                                        class="fab fa-whatsapp"></i> Contact via WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slide-prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slide-next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                </div>
+            </div>
+
+            <!-- Categories Section -->
+            <section class="section categories-section">
+                <div class="container">
+                    <h2 class="section-title" data-i18n="shop_by_category">Shop by Category</h2>
+                    <div class="category-grid">
+                        <div class="category-card" onclick="filterCategoryAndNav('beni-ouarain')">
+                            <div class="cat-img" style="background-image: url('assets/images/222.jpeg');"></div>
+                            <h3 data-i18n="cat_beni_ouarain">Beni Ouarain</h3>
+                        </div>
+                        <div class="category-card" onclick="filterCategoryAndNav('kilim')">
+                            <div class="cat-img" style="background-image: url('assets/images/001.jpeg');"></div>
+                            <h3 data-i18n="cat_kilim">Kilim</h3>
+                        </div>
+                        <div class="category-card" onclick="filterCategoryAndNav('berber')">
+                            <div class="cat-img" style="background-image: url('assets/images/0001.jpeg');"></div>
+                            <h3 data-i18n="cat_berber">Classic Berber</h3>
+                        </div>
+                        <div class="category-card" onclick="filterCategoryAndNav('handmade')">
+                            <div class="cat-img" style="background-image: url('assets/images/1.jpeg');"></div>
+                            <h3 data-i18n="cat_handmade_red">Red & Gold Handmade</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- SHOP VIEW -->
+        <section id="shop-view" class="view">
+            <!-- Shop Hero Section -->
+            <div class="shop-hero">
+                <div class="container shop-hero-inner">
+                    <div class="shop-hero-text">
+                        <h1 data-i18n="shop_collection_title">Our Exclusive Collection</h1>
+                        <p data-i18n="shop_collection_desc">Discover authentic Moroccan rugs, handwoven with passion and heritage. Each piece tells a unique story.</p>
+                    </div>
+                    <div class="shop-hero-images">
+                        <div class="hero-img img-1" style="background-image: url('assets/images/3 (1).jpeg');"></div>
+                        <div class="hero-img img-2" style="background-image: url('assets/images/222.jpeg');"></div>
+                        <div class="hero-img img-3" style="background-image: url('assets/images/1.jpeg');"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container shop-container">
+                <aside class="shop-sidebar">
+                    <div class="search-box">
+                        <input type="text" id="productSearch" placeholder="Search carpets..."
+                            data-i18n-placeholder="search_placeholder">
+                        <i class="fas fa-search"></i>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4 data-i18n="filter_category">Category</h4>
+                        <div class="filter-options" id="category-filters">
+                            <label><input type="radio" name="cat" value="all" checked> <span
+                                    data-i18n="all">All</span></label>
+                            <label><input type="radio" name="cat" value="berber"> <span
+                                    data-i18n="cat_berber">Berber</span></label>
+                            <label><input type="radio" name="cat" value="beni-ouarain"> <span
+                                    data-i18n="cat_beni_ouarain">Beni Ouarain</span></label>
+                            <label><input type="radio" name="cat" value="kilim"> <span
+                                    data-i18n="cat_kilim">Kilim</span></label>
+                            <label><input type="radio" name="cat" value="handmade"> <span
+                                    data-i18n="cat_handmade">Handmade</span></label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4 data-i18n="filter_price">Price (MAD)</h4>
+                        <div class="filter-options">
+                            <input type="range" id="priceRange" min="0" max="50000" value="50000" step="500">
+                            <div class="price-display">
+                                <span id="priceValue">50000</span> MAD
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <main class="shop-main">
+                    <div class="product-grid" id="product-grid">
+                        <!-- Products will be injected here via JS -->
+                    </div>
+                    <div id="no-products" class="hidden" style="text-align:center; padding: 2rem;">
+                        <p data-i18n="no_products">No products found matching your criteria.</p>
+                    </div>
+                </main>
+            </div>
+        </section>
+
+        <!-- SINGLE PRODUCT VIEW -->
+        <section id="product-view" class="view">
+            <div class="container product-detail-container">
+                <button class="back-btn" onclick="navigate('shop')"><i class="fas fa-arrow-left"></i> <span
+                        data-i18n="back_to_shop">Back to Shop</span></button>
+                <div class="product-detail-grid">
+                    <div class="product-gallery">
+                        <img id="sp-image" src="" alt="Product Image">
+                        <div id="sp-thumbnails" class="product-thumbnails"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <div class="badge-group">
+                                <span id="sp-category" class="category-tag">Category</span>
+                                <span id="sp-badge" class="product-badge hidden">Limited Edition</span>
+                            </div>
+                            <div class="reviews">
+                                <i class="fas fa-star text-gold"></i>
+                                <i class="fas fa-star text-gold"></i>
+                                <i class="fas fa-star text-gold"></i>
+                                <i class="fas fa-star text-gold"></i>
+                                <i class="fas fa-star-half-alt text-gold"></i>
+                                <span>(24 <span data-i18n="reviews">reviews</span>)</span>
+                            </div>
+                        </div>
+                        <h1 id="sp-title">Product Title</h1>
+                        <div class="product-pricing">
+                            <p class="product-price"><span id="sp-price">0</span> MAD</p>
+                            <p id="sp-price-usd" class="product-price-usd"></p>
+                        </div>
+
+                        <div class="product-description">
+                            <h4 data-i18n="sp_description">Description</h4>
+                            <p id="sp-desc">Product description goes here...</p>
+                        </div>
+
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-block btn-lg" onclick="openWhatsAppOrderModal()">
+                                <i class="fab fa-whatsapp"></i> <span data-i18n="order_via_wa">Order via WhatsApp</span>
+                            </button>
+                        </div>
+
+                        <div class="product-features">
+                            <div class="feature"><i class="fas fa-truck"></i> <span data-i18n="feat_shipping">Free
+                                    Shipping</span></div>
+                            <div class="feature"><i class="fas fa-certificate"></i> <span data-i18n="feat_auth">100%
+                                    Authentic</span></div>
+                            <div class="feature"><i class="fas fa-undo"></i> <span data-i18n="feat_return">14-Day
+                                    Returns</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT VIEW -->
+        <section id="contact-view" class="view">
+            <div class="page-header">
+                <h1 data-i18n="nav_contact">Contact Us</h1>
+            </div>
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2 data-i18n="get_in_touch">Get in Touch</h2>
+                    <p data-i18n="contact_text">We'd love to hear from you. Reach out to us via WhatsApp for immediate
+                        assistance or fill out the form below.</p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/212773110228?text=Hello,%20I%20am%20interested%20in%20your%20Moroccan%20carpets"
+                                    target="_blank">+212 773 11 02 28</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4 data-i18n="email">Email</h4>
+                                <p>contact@zrabimaroc.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4 data-i18n="location">Location</h4>
+                                <p>Marrakesh, Morocco</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/212773110228?text=Hello,%20I%20am%20interested%20in%20your%20Moroccan%20carpets"
+                        target="_blank" class="btn btn-primary" style="margin-top: 1rem;"><i
+                            class="fab fa-whatsapp"></i> <span data-i18n="msg_us_wa">Message us on WhatsApp</span></a>
+                </div>
+                <div class="contact-form">
+                    <form onsubmit="handleContactSubmit(event)">
+                        <div class="form-group">
+                            <label data-i18n="form_name">Name</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="form_email">Email</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="form_msg">Message</label>
+                            <textarea rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" data-i18n="send_msg">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ VIEW -->
+        <section id="faq-view" class="view">
+            <div class="page-header">
+                <h1 data-i18n="nav_faq">Frequently Asked Questions</h1>
+            </div>
+            <div class="container faq-container">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <h3 data-i18n="faq_1_q">What is the shipping time?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p data-i18n="faq_1_a">Local shipping in Morocco takes 2-4 business days. International
+                                shipping generally takes 7-14 business days depending on your location and customs
+                                processing.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <h3 data-i18n="faq_2_q">What payment methods are accepted?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p data-i18n="faq_2_a">We accept payments via PayPal, major credit cards (Visa/Mastercard),
+                                and direct bank transfers. We also facilitate cash on delivery for orders within
+                                Morocco.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <h3 data-i18n="faq_3_q">Are your carpets 100% handmade?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p data-i18n="faq_3_a">Yes! Our carpets are 100% authentic and hand-woven by skilled
+                                artisans across the Atlas Mountains using traditional techniques passed down through
+                                generations.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <h3 data-i18n="faq_4_q">What is your return policy?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p data-i18n="faq_4_a">We offer a 14-day return policy for unused items in their original
+                                condition. Please note that return shipping costs are the responsibility of the customer
+                                unless the item arrived damaged.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <h3 data-i18n="faq_5_q">Do you ship internationally?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p data-i18n="faq_5_a">Absolutely. Our carpets adorn homes around the world. We partner with
+                                reliable international couriers like DHL and FedEx to ensure your package arrives
+                                safely.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Zrabi Maroc</h3>
+                <p data-i18n="footer_desc">Bringing the authentic warmth and luxurious artistry of Moroccan handmade
+                    carpets to your home.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="quick_links">Quick Links</h4>
+                <a href="#" onclick="navigate('home')" data-i18n="nav_home">Home</a>
+                <a href="#" onclick="navigate('shop')" data-i18n="nav_shop">Shop</a>
+                <a href="#" onclick="navigate('faq')" data-i18n="nav_faq">FAQ</a>
+                <a href="#" onclick="navigate('contact')" data-i18n="nav_contact">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="contact_us">Contact</h4>
+                <p><i class="fab fa-whatsapp"></i> +212 773 11 02 28</p>
+                <p><i class="fas fa-envelope"></i> contact@zrabimaroc.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Marrakesh, Morocco</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Zrabi Maroc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/212773110228?text=Hello,%20I%20am%20interested%20in%20your%20Moroccan%20carpets"
+        target="_blank" id="floating-whatsapp" class="floating-wa">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- WHATSAPP ORDER MODAL -->
+    <div id="wa-order-modal" class="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 data-i18n="complete_order">Complete Order via WhatsApp</h3>
+                <button class="close-modal" onclick="closeModal()"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <div class="order-summary">
+                    <img id="modal-img" src="" alt="Product">
+                    <div>
+                        <h4 id="modal-title">Product</h4>
+                        <p class="price"><span id="modal-price">0</span> MAD</p>
+                    </div>
+                </div>
+                <form id="wa-order-form" onsubmit="submitWhatsAppOrder(event)">
+                    <div class="form-group">
+                        <label data-i18n="form_name">Full Name</label>
+                        <input type="text" id="wa-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="form_phone">Phone Number</label>
+                        <input type="tel" id="wa-phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="form_address">Address</label>
+                        <textarea id="wa-address" rows="2" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="form_qty">Quantity</label>
+                        <input type="number" id="wa-qty" value="1" min="1" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block"><i class="fab fa-whatsapp"></i> <span
+                            data-i18n="send_order_wa">Send Order via WhatsApp</span></button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
